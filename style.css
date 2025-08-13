@@ -1,0 +1,68 @@
+*{
+    margin: 0px;
+    padding : 0px;
+}
+
+.logo{
+    background-image: url("https://cdn-icons-png.flaticon.com/512/9374/9374926.png");
+    background-size: cover;
+    height: 100px;
+    width: 100px;
+    display: block;
+    margin: auto;
+}
+body{
+    background-image: linear-gradient(rgba(0, 0, 255, 0.414),rgba(255, 255, 0, 0.677));
+}
+
+.container{
+    max-width: 955px;
+    /* background-color: aqua; */
+    margin: auto;
+    display: block;
+    height: 70vh;
+    border: 2px solid black;
+    padding: 33px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+.message{
+    background-color: yellowgreen;
+    width: 24%;
+    padding: 10px;
+    margin: 17px 2px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.left{
+    float: left;
+    clear: both;
+
+}
+
+.right{
+    float: right;
+    clear: both;
+
+}
+
+#send-container{
+    text-align: center;
+}
+
+#messageInp{
+    width: 72%;
+    border: 2px solid black;
+    height: 34px;
+    border-radius: 5px;
+}
+
+.btn{
+    height: 34px;
+    border: 2px solid black;
+    cursor: pointer;
+    width: 50px;
+    border-radius: 5px;
+}
